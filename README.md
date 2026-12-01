@@ -1,1 +1,0 @@
-# caredigipad-pro
